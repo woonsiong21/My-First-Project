@@ -9,3 +9,9 @@ Hello! This is my first GitHub project.
 - Learn GitHub
 - Learn Git
 - Learn Python
+
+## Day 10 Practice
+
+I am learning Pull Requests.
+
+This is my first PR practice.
